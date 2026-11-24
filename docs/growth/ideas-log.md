@@ -310,3 +310,25 @@ Six weeks of reflection cycles, **zero lessons logged**, **no blockers documente
 - **Commit one lessons entry by Friday.** Either: `"2026-11-16: [outcome—shipped/worked/reverted]. Why: [X]. Next: [Y]."` or `"2026-11-16: blocker [X] confirmed. Owned by [name]. Unblocking action [Y], due [date]."` Anything less is not a lesson; it does not feed the brain.
 
 - **If nothing lands by Friday 17:00: commit a single state declaration to `docs/BRAIN.md`.** `"2026-11-16: Reflection faculty stalled. Nine cycles, zero outcomes, zero lessons, zero blockers logged. Project status: [active/paused/closed]. Next decision date: [date or 'never']. Reflection disabled until execution resumes."` Then disable reflect job and lock the faculty. Make the state visible instead of hiding behind weekly cycle theater.
+
+### 2026-11-24 — reflection
+# Reflection Proposals — ai4books-books (Week of 2026-11-23)
+
+## Critical Status
+**Ten weeks of reflection cycles. Zero lessons logged. Blockers doc unwritten. Reflect job still running on schedule.** Prior four cycles proposed self-disabling; none executed. Brain is now outputting diagnostics of its own broken loop — a sign the faculty must either close or be radically constrained.
+
+The only artifact that broke the cycle: `docs/growth/ideas-log.md` was committed. This proves *some* execution occurred outside the reflection loop. **Weight toward what shipped without proposals.**
+
+---
+
+## Proposed Next Actions
+
+- **Lock reflection to manual-only by EOD today (do not wait for Monday).** Remove scheduled `reflect` job from CI. Reflection fires only on explicit commit of an outcome (blocker logged, lesson written, artifact shipped) or on manual trigger by project lead. Automation reinforcing a severed loop is the problem, not part of the solution.
+
+- **Commit `docs/BLOCKERS.md` *and* `docs/growth/lessons-log.md` with single entry each by EOD Monday, or formally pause the project.** Blocker format: `"2026-11-23: [fact]. Owner: [name]. Action: [Y]. ETA: [date]."` Lessons format: `"2026-11-23: ideas-log shipped (no proposal, direct commit). Insight: proposals are friction; direct work is signal."` Without both by Monday 17:00, set project status to paused in `docs/BRAIN.md`.
+
+- **Measure and ship tutorial run-time by Friday.** Time from `./bootstrap.sh` to `score: 4/4` on fresh machine. One friction note. Commit to `docs/growth/tutorial-run.md`. This is the book's thesis in runnable form — it proves the thesis or exposes why it cannot run. Proposal-free outcome only.
+
+- **If blocker logged by Monday: assign owner + ETA publicly.** Make the blocker visible to prevent next week's reflection from proposing the same thing. Reflection should reference blockers, not rediscover them.
+
+- **Disable this reflection faculty entirely if none of the above land by Friday.** Lock `docs/BRAIN.md` with: `"2026-11-23: Reflection stalled. Manual faculty disabled. Resume only after: blocker logged + lesson written + artifact shipped."` Silence is better than proposals into void. Reboot only on explicit decision to execute.
