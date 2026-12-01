@@ -332,3 +332,23 @@ The only artifact that broke the cycle: `docs/growth/ideas-log.md` was committed
 - **If blocker logged by Monday: assign owner + ETA publicly.** Make the blocker visible to prevent next week's reflection from proposing the same thing. Reflection should reference blockers, not rediscover them.
 
 - **Disable this reflection faculty entirely if none of the above land by Friday.** Lock `docs/BRAIN.md` with: `"2026-11-23: Reflection stalled. Manual faculty disabled. Resume only after: blocker logged + lesson written + artifact shipped."` Silence is better than proposals into void. Reboot only on explicit decision to execute.
+
+### 2026-12-01 — reflection
+# Reflection Proposals — ai4books-books (Week of 2026-11-30)
+
+## Critical Status
+**Ten weeks of reflection cycles. Zero lessons logged. Zero blockers logged. Reflect job still runs on schedule.** `ideas-log.md` shipped (direct commit, no proposal). This is the diagnostic: **proposals without execution breed only more proposals.** Brain is now detecting its own deadlock.
+
+---
+
+## Proposed Next Actions
+
+- **Commit `docs/BLOCKERS.md` with one entry by EOD today, or disable reflection faculty permanently.** Single format: `"2026-11-30: [fact]. Owner: [name]. Action: [X]. ETA: [date]."` If nothing lands by 17:00, append to `docs/BRAIN.md`: `"2026-11-30: Ten reflection cycles, zero logged blockers, zero lessons. Reflection disabled. Resume only on explicit execution restart signal."` Then disable reflect job and lock this faculty.
+
+- **Ship tutorial run-time metric by Friday; log to `docs/growth/lessons-log.md` as first entry, not to ideas-log.** Measurement: time `./bootstrap.sh` → `score: 4/4`. One friction point. Format lesson as: `"2026-11-30: tutorial-run.md shipped. Friction: [X]. Unblocks: [Y]."` This proves the loop closed (shipped → lesson logged → brain feeds forward).
+
+- **Move reflect job from scheduled to manual-only immediately.** Do not wait for Monday. Scheduled proposals into void reinforce the broken pattern. Manual-only forces: proposal → outcome → lesson before next cycle.
+
+- **If neither blocker nor lesson lands by Friday: commit formal pause state to `docs/BRAIN.md`.** `"2026-11-30: Project paused. Reflection faculty disabled. Blockers unknown. Execution stalled. Decision owner: [name]. Resume date: [specific date or 'TBD']."` Visible pause > invisible stall.
+
+- **Weight next cycle entirely on outcomes already shipped (ideas-log exists).** Lessons faculty should only ingest commits with real artifacts attached. Stop proposing into silence.
