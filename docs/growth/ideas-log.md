@@ -352,3 +352,21 @@ The only artifact that broke the cycle: `docs/growth/ideas-log.md` was committed
 - **If neither blocker nor lesson lands by Friday: commit formal pause state to `docs/BRAIN.md`.** `"2026-11-30: Project paused. Reflection faculty disabled. Blockers unknown. Execution stalled. Decision owner: [name]. Resume date: [specific date or 'TBD']."` Visible pause > invisible stall.
 
 - **Weight next cycle entirely on outcomes already shipped (ideas-log exists).** Lessons faculty should only ingest commits with real artifacts attached. Stop proposing into silence.
+
+### 2026-12-08 — reflection
+# Reflection Proposals — ai4books-books (Week of 2026-12-08)
+
+## Critical Status
+**Eleven weeks of reflection cycles. Zero lessons logged. Zero blockers logged. `ideas-log.md` shipped (direct work, no proposal). Reflect job still scheduled.** The diagnostic is now clear: **proposals without execution feedback loop create theater, not progress.** This faculty must close or radically change.
+
+---
+
+## Proposed Next Actions
+
+- **Disable reflect job in CI immediately (do not schedule another cycle).** It is outputting diagnostics of its own broken loop. Lock reflection to manual-only: fire only after outcome commit lands. Scheduled proposals into void are now *confirmed waste*.
+
+- **Commit `docs/BLOCKERS.md` with one entry *or* formal pause state by EOD tomorrow.** Format: `"2026-12-08: [blocker fact]. Owner: [name]. Unblocking action: [X]. ETA: [date]."` OR `"2026-12-08: No blockers; project paused. Owner: [name]. Resume: [date or decision pending]."` State must be visible and owned. If nothing by 17:00 tomorrow: append to `docs/BRAIN.md`: `"Reflection disabled 2026-12-08. Zero outcomes on ten cycles. Reboot on explicit execution signal only."` Then lock this faculty.
+
+- **Ship tutorial run-time one-liner by Friday (no proposal required; direct commit).** Measure: `./bootstrap.sh` → `score: 4/4` on fresh machine. One friction. Commit to `docs/growth/tutorial-run.md`. Then log lesson: `"2026-12-08: tutorial-run shipped. Friction: [X]."` to `docs/growth/lessons-log.md`. This closes the loop: outcome → lesson → brain feeds forward.
+
+- **If pause state commits by tomorrow: set explicit resume trigger in `docs/BRAIN.md`.** Not "TBD." Examples: `"Resume on: blocker [X] resolved by [date]"` or `"Resume on: decision owner [name] signals restart by [date]."` Invisible stall kills future trust in reflection.
