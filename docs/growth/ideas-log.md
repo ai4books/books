@@ -370,3 +370,25 @@ The only artifact that broke the cycle: `docs/growth/ideas-log.md` was committed
 - **Ship tutorial run-time one-liner by Friday (no proposal required; direct commit).** Measure: `./bootstrap.sh` → `score: 4/4` on fresh machine. One friction. Commit to `docs/growth/tutorial-run.md`. Then log lesson: `"2026-12-08: tutorial-run shipped. Friction: [X]."` to `docs/growth/lessons-log.md`. This closes the loop: outcome → lesson → brain feeds forward.
 
 - **If pause state commits by tomorrow: set explicit resume trigger in `docs/BRAIN.md`.** Not "TBD." Examples: `"Resume on: blocker [X] resolved by [date]"` or `"Resume on: decision owner [name] signals restart by [date]."` Invisible stall kills future trust in reflection.
+
+### 2026-12-15 — reflection
+# Reflection Proposals — ai4books-books (Week of 2026-12-15)
+
+## Critical Status
+**Twelve weeks of reflection cycles. Zero lessons logged. Zero blockers logged. `ideas-log.md` shipped (direct work). Reflect job *still* scheduled.** Prior three cycles proposed disabling reflection; none executed. Brain is now outputting *identical diagnostic* for the fourth time — a sign the faculty itself has become the problem.
+
+**Signal change: Stop proposing solutions to a stalled loop. Close the faculty or force execution.**
+
+---
+
+## Proposed Next Actions
+
+- **Delete reflect job from CI by EOD today (non-negotiable).** Scheduled proposals into execution void are confirmed waste (three prior cycles proved this). Lock reflection to: manual trigger only, fires *after* outcome commit lands. Silence > repeated diagnostics of broken loop.
+
+- **Commit `docs/BLOCKERS.md` with one entry by EOD today, or append "DISABLED" state to `docs/BRAIN.md` and lock this faculty permanently.** Single blocker format: `"2026-12-15: [fact]. Owner: [name]. Action: [X]. ETA: [date]."` If nothing by 17:00: append `"2026-12-15: Reflection faculty disabled. Twelve cycles, zero blockers, zero lessons, zero outcomes. Reboot on: explicit execution signal (blocker logged OR lesson written OR artifact shipped)."` Then remove all reflection permissions.
+
+- **Ship `docs/growth/tutorial-run.md` (one-liner: time + friction) by EOD Wednesday, commit `docs/growth/lessons-log.md` entry (what we learned from run-time), close loop in one cycle.** No proposal required. Direct commit. This is the only signal that breaks the cycle: outcome → lesson → brain refed. Measure: `./bootstrap.sh` → `score: 4/4`. One friction point. Example lesson: `"2026-12-15: bootstrap takes 2m45s. Friction: graphify-out rebuild. Unblocks: add to .gitignore (already done)."`
+
+- **If blocker lands by today: schedule review meeting with owner by Friday.** Make blocker visible and owned. Next reflection should *reference* blockers, not rediscover them. If blocker stalls, escalate to decision owner for pause/resume signal.
+
+- **Reboot reflection faculty *only* on: blocker logged AND lesson written AND artifact shipped in same cycle.** Until then, faculty is read-only (ingests, does not propose). Three consecutive "silence is better" weeks = proposal faculty deleted entirely.
